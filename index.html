@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For My Favorite Person</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div class="floating floating-one"></div>
+    <div class="floating floating-two"></div>
+    <div class="floating floating-three"></div>
+    <div class="sparkle-layer" id="sparkleLayer" aria-hidden="true"></div>
+
+    <header class="hero">
+      <nav class="topbar">
+        <span class="brand">Our little universe</span>
+        <span class="tag">A page made with love</span>
+      </nav>
+
+      <section class="hero-copy reveal">
+        <p class="eyebrow">For the girl who made ordinary days feel golden</p>
+        <h1>Every scroll is another reason why my heart chose you.</h1>
+        <p class="lead">
+          I wanted something brighter than a message and sweeter than a simple question,
+          so I made you a tiny world full of color, memories, affection, and one very important question waiting at the end.
+        </p>
+        <a class="scroll-link" href="#story">Start the love story</a>
+      </section>
+
+      <div class="hero-orbit" aria-hidden="true">
+        <div class="orbit-card card-one">
+          <span>your laugh</span>
+        </div>
+        <div class="orbit-card card-two">
+          <span>your kindness</span>
+        </div>
+        <div class="orbit-card card-three">
+          <span>your magic</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="story-grid" id="story">
+        <article class="story-card reveal">
+          <p class="card-number">01</p>
+          <h2>You feel like peace.</h2>
+          <p>
+            In your presence, life slows down in the best way. The noisy parts soften, the hard parts become lighter,
+            and even silence starts to feel complete because it is shared with you.
+          </p>
+        </article>
+
+        <article class="story-card reveal">
+          <p class="card-number">02</p>
+          <h2>You make joy look effortless.</h2>
+          <p>
+            You turn tiny moments into favorite memories. A simple conversation becomes a highlight,
+            a smile becomes a full day of happiness, and a glance becomes a reason to fall harder.
+          </p>
+        </article>
+
+        <article class="story-card reveal">
+          <p class="card-number">03</p>
+          <h2>You are home to my heart.</h2>
+          <p>
+            Loving you does not feel forced or complicated. It feels natural, sincere, full, and sure.
+            It feels like every future version of me wants to keep choosing you.
+          </p>
+        </article>
+      </section>
+
+      <section class="letter reveal">
+        <div class="letter-panel">
+          <p class="eyebrow">A soft confession</p>
+          <h2>If I could write this feeling in the sky, I would.</h2>
+          <p>
+            I love the way you exist in the world. I love your warmth, your beauty, your spirit, your heart.
+            I love the way you make love feel safe and exciting at the same time. With you, I do not just imagine the future,
+            I look forward to it.
+          </p>
+          <p>
+            I want more laughter with you, more ordinary mornings with you, more celebrations with you,
+            more stories, more adventures, more quiet nights, more everything. I want a forever that sounds like your name.
+          </p>
+        </div>
+      </section>
+
+      <section class="promise reveal">
+        <div class="promise-copy">
+          <p class="eyebrow">My promise</p>
+          <h2>I will keep choosing tenderness.</h2>
+          <p>
+            I will keep showing up with care. I will keep protecting your heart, listening deeply,
+            celebrating your dreams, and finding new ways to remind you that you are loved.
+          </p>
+        </div>
+        <div class="promise-list">
+          <div class="promise-pill">More laughter</div>
+          <div class="promise-pill">More adventures</div>
+          <div class="promise-pill">More flowers</div>
+          <div class="promise-pill">More soft moments</div>
+          <div class="promise-pill">More us</div>
+        </div>
+      </section>
+
+      <section class="proposal reveal" id="proposal">
+        <div class="proposal-card">
+          <p class="eyebrow">The question that matters most</p>
+          <h2>Will you marry me?</h2>
+          <p class="proposal-text">
+            My heart already knows its answer. I hope yours says yes too.
+          </p>
+
+          <div class="button-stage" id="buttonStage">
+            <button class="answer-button yes-button" id="yesButton" type="button">Yes, my love</button>
+            <button class="answer-button no-button" id="noButton" type="button" aria-label="No">No</button>
+          </div>
+
+          <p class="button-note" id="buttonNote">Hint: one of these buttons is far smarter than the other.</p>
+          <p class="success-message" id="successMessage" hidden>
+            You said yes. My favorite word in the world now has a witness.
+          </p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

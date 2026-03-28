@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>She Said Yes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="celebration.css">
+</head>
+<body>
+  <div class="celebration-page">
+    <div class="scene-glow glow-one"></div>
+    <div class="scene-glow glow-two"></div>
+    <div class="scene-glow glow-three"></div>
+
+    <div class="heart-rain" id="heartRain" aria-hidden="true"></div>
+
+    <main class="celebration-shell">
+      <section class="celebration-copy">
+        <p class="eyebrow">A yes worth the whole sky</p>
+        <h1>She said yes, and everything changed in the gentlest way.</h1>
+        <p class="lead">
+          One beautiful question led to one unforgettable answer.
+          What followed was laughter, relief, a quiet little pause, and then a kiss held inside a promise.
+        </p>
+        <p class="lead lead-secondary">
+          This page keeps that moment alive: the proposal, the embrace, and the feeling that forever just began.
+        </p>
+        <a class="back-link" href="index.html">Relive the proposal</a>
+      </section>
+
+      <section class="romance-stage" aria-label="Romantic celebration scene">
+        <div class="halo"></div>
+        <div class="spark-ring"></div>
+
+        <svg class="couple-scene" viewBox="0 0 900 700" role="img" aria-label="A proposal turning into an embrace and kiss">
+          <defs>
+            <linearGradient id="skyGlow" x1="0%" x2="100%" y1="0%" y2="100%">
+              <stop offset="0%" stop-color="#fff5de"></stop>
+              <stop offset="55%" stop-color="#ffd4ea"></stop>
+              <stop offset="100%" stop-color="#f8bfd3"></stop>
+            </linearGradient>
+            <linearGradient id="silhouetteFill" x1="0%" x2="0%" y1="0%" y2="100%">
+              <stop offset="0%" stop-color="#7a2447"></stop>
+              <stop offset="100%" stop-color="#481327"></stop>
+            </linearGradient>
+            <linearGradient id="dressFill" x1="0%" x2="100%" y1="0%" y2="100%">
+              <stop offset="0%" stop-color="#ff8db7"></stop>
+              <stop offset="100%" stop-color="#ff5f95"></stop>
+            </linearGradient>
+            <radialGradient id="groundGlow" cx="50%" cy="50%" r="60%">
+              <stop offset="0%" stop-color="#fff6fb"></stop>
+              <stop offset="100%" stop-color="#f6adc8" stop-opacity="0"></stop>
+            </radialGradient>
+            <filter id="softBlur">
+              <feGaussianBlur stdDeviation="10"></feGaussianBlur>
+            </filter>
+          </defs>
+
+          <ellipse cx="450" cy="590" rx="240" ry="64" fill="url(#groundGlow)" opacity="0.9"></ellipse>
+          <ellipse cx="450" cy="610" rx="300" ry="46" fill="#f5b9d0" opacity="0.42"></ellipse>
+
+          <g class="proposal-prologue">
+            <g class="ring-glow">
+              <circle cx="442" cy="415" r="14" fill="#fff6c4"></circle>
+              <circle cx="442" cy="415" r="28" fill="#fff6c4" opacity="0.32"></circle>
+            </g>
+
+            <g class="proposer proposer-kneel">
+              <ellipse cx="322" cy="286" rx="38" ry="43" fill="url(#silhouetteFill)"></ellipse>
+              <path d="M308 325 C315 320 327 320 334 326 L340 343 C329 350 317 350 304 343 Z" fill="url(#silhouetteFill)"></path>
+              <path d="M286 347 C301 333 324 330 344 336 C370 344 384 366 383 393 L382 448 L270 447 L274 390 C275 372 276 357 286 347 Z" fill="url(#silhouetteFill)"></path>
+              <path d="M333 360 C366 367 399 383 425 403" stroke="#6d1f40" stroke-width="16" stroke-linecap="round"></path>
+              <path d="M286 362 C268 382 255 408 246 438" stroke="#6d1f40" stroke-width="15" stroke-linecap="round"></path>
+              <path d="M276 446 C302 451 334 452 364 449 L398 498 C409 512 398 532 379 531 L343 489 L310 487 Z" fill="url(#silhouetteFill)"></path>
+              <path d="M304 447 L278 533 C272 552 247 557 239 540 L259 448 Z" fill="url(#silhouetteFill)"></path>
+              <path d="M360 447 L426 494 C444 507 440 532 420 537 L345 491 Z" fill="url(#silhouetteFill)"></path>
+            </g>
+
+            <g class="partner partner-standing">
+              <ellipse cx="558" cy="245" rx="40" ry="46" fill="url(#silhouetteFill)"></ellipse>
+              <path d="M544 285 C552 280 565 280 572 286 L577 304 C566 311 553 311 541 304 Z" fill="url(#silhouetteFill)"></path>
+              <path d="M524 315 C543 298 576 296 598 311 C625 330 631 370 625 429 L617 520 L499 520 L491 425 C486 374 494 333 524 315 Z" fill="url(#dressFill)"></path>
+              <path d="M521 325 C500 349 489 383 487 425" stroke="#f07ea9" stroke-width="15" stroke-linecap="round"></path>
+              <path d="M596 325 C618 348 629 383 630 425" stroke="#f07ea9" stroke-width="15" stroke-linecap="round"></path>
+              <path d="M513 520 L498 596" stroke="#7a2447" stroke-width="16" stroke-linecap="round"></path>
+              <path d="M598 520 L613 596" stroke="#7a2447" stroke-width="16" stroke-linecap="round"></path>
+              <path d="M523 339 C492 365 469 392 452 414" stroke="#f7a8c6" stroke-width="14" stroke-linecap="round"></path>
+            </g>
+          </g>
+
+          <g class="embrace-epilogue" opacity="0">
+            <g class="lover lover-left">
+              <ellipse cx="405" cy="265" rx="38" ry="42" fill="url(#silhouetteFill)"></ellipse>
+              <path d="M391 303 C398 297 411 297 418 303 L422 319 C412 327 400 327 390 319 Z" fill="url(#silhouetteFill)"></path>
+              <path d="M359 333 C378 314 413 310 440 322 C470 334 484 361 484 397 L476 533 L365 533 L350 404 C346 374 345 348 359 333 Z" fill="url(#silhouetteFill)"></path>
+              <path d="M436 344 C468 355 499 378 522 409" stroke="#6d1f40" stroke-width="15" stroke-linecap="round"></path>
+              <path d="M368 353 C394 372 413 394 428 422" stroke="#6d1f40" stroke-width="15" stroke-linecap="round"></path>
+              <path d="M388 531 L368 603" stroke="#6d1f40" stroke-width="16" stroke-linecap="round"></path>
+              <path d="M449 531 L437 602" stroke="#6d1f40" stroke-width="16" stroke-linecap="round"></path>
+            </g>
+
+            <g class="lover lover-right">
+              <ellipse cx="499" cy="258" rx="37" ry="43" fill="url(#silhouetteFill)"></ellipse>
+              <path d="M485 297 C493 291 506 291 513 297 L518 314 C507 321 494 321 483 314 Z" fill="url(#silhouetteFill)"></path>
+              <path d="M457 324 C478 307 513 307 538 321 C571 339 582 374 577 426 L562 543 L451 543 L440 423 C436 377 438 342 457 324 Z" fill="url(#dressFill)"></path>
+              <path d="M475 340 C448 354 426 375 407 408" stroke="#f7a8c6" stroke-width="15" stroke-linecap="round"></path>
+              <path d="M534 342 C509 359 486 385 467 419" stroke="#f7a8c6" stroke-width="15" stroke-linecap="round"></path>
+              <path d="M472 540 L457 604" stroke="#7a2447" stroke-width="16" stroke-linecap="round"></path>
+              <path d="M534 540 L546 604" stroke="#7a2447" stroke-width="16" stroke-linecap="round"></path>
+            </g>
+
+            <path class="kiss-line" d="M437 258 C450 247 466 244 478 247" stroke="#ffc2da" stroke-width="8" stroke-linecap="round" opacity="0.7"></path>
+          </g>
+        </svg>
+
+        <div class="scene-caption">
+          <span>He asked.</span>
+          <span>She said yes.</span>
+          <span>Then love took over the whole sky.</span>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="celebration.js"></script>
+</body>
+</html>
